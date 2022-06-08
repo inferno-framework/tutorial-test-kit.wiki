@@ -7,12 +7,18 @@ the goal of providing a simple set of tests for servers of the US Core Implement
 start at the beginning, and work through each step, or skip to steps you are interested in.  Each step
 provides a branch to provide an easy starting point.
 
+## Servers to test against
 Since we are writing tests for servers, it is helpful to have reference servers to develop tests against.  Some
 commonly used reference servers, loaded with data, includes:
 
 * **Inferno Standardized API Demonstration Server**: https://inferno.healthit.gov/reference-server/r4.  This server is protected by a simple mock OAuth2.0 implementation, which can be bypassed by using `SAMPLE_TOKEN` bearer token.  Use patient `85` or `355`.
 * **HAPI Public Server**: https://hapi.fhir.org/r4
 
+## Environment setup ##
+
+..installation instructions (probably should be links, if they are long)
+
+## Tutorial Steps
 1. [Create a new search test](https://github.com/inferno-training/inferno-tutorial/wiki/1.-Create-a-new-search-test)
 1. Step 2
 1. Step 3
