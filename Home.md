@@ -1,9 +1,19 @@
-Welcome to the inferno-tutorial wiki!
+Welcome to the Inferno Test Kit tutorial.  This is a walk-through of useful functionality provided by the Inferno
+Framework to help users develop and package Inferno Test Suites, which can be used to evaluate conformance of
+FHIR systems to applicable FHIR Implementation Guides or other criteria.
 
-Getting started
+This tutorial is designed to demonstrate commonly used capabilities by the Inferno Framework step-by-step, with
+the goal of providing a simple set of tests for servers of the US Core Implementation Guide.  You can either
+start at the beginning, and work through each step, or skip to steps you are interested in.  Each step
+provides a branch to provide an easy starting point.
 
-* Setup
-* [1. Create a new search test](https://github.com/inferno-training/inferno-tutorial/wiki/1.-Create-a-new-search-test)
-* Step 2
-* Step 3
-* Step 4
+Since we are writing tests for servers, it is helpful to have reference servers to develop tests against.  Some
+commonly used reference servers, loaded with data, includes:
+
+* **Inferno Standardized API Demonstration Server**: https://inferno.healthit.gov/reference-server/r4.  This server is protected by a simple mock OAuth2.0 implementation, which can be bypassed by using `SAMPLE_TOKEN` bearer token.  Use patient `85` or `355`.
+* **HAPI Public Server**: https://hapi.fhir.org/r4
+
+1. [Create a new search test](https://github.com/inferno-training/inferno-tutorial/wiki/1.-Create-a-new-search-test)
+1. Step 2
+1. Step 3
+1. Step 4
