@@ -23,6 +23,4 @@ Additional public test servers are listed on the HL7 Confluence [Public Test Ser
 ## Tutorial Steps
 1. [Add `bearer_token` user input](https://github.com/inferno-training/inferno-tutorial/wiki/1.-Accepting-User-Bearer-Token-Input)
 1. [Create a new search test](https://github.com/inferno-training/inferno-tutorial/wiki/2.-Create-a-new-search-test)
-1. Step 2
-1. Step 3
-1. Step 4
+1. Add implementation guide package
