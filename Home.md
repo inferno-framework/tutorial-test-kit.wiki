@@ -14,6 +14,8 @@ commonly used reference servers, loaded with data, includes:
 * **Inferno Standardized API Demonstration Server**: https://inferno.healthit.gov/reference-server/r4.  This server is protected by a simple mock OAuth2.0 implementation, which can be bypassed by using `SAMPLE_TOKEN` bearer token.  Use patient `85` or `355`.
 * **HAPI Public Server**: https://hapi.fhir.org/r4
 
+Other public test server information can be found on the HL7 Confluence [Public Test Servers](https://confluence.hl7.org/display/FHIR/Public+Test+Servers) Page
+
 ## Environment setup ##
 
 ..installation instructions (probably should be links, if they are long)
