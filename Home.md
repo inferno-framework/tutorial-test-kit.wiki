@@ -18,7 +18,7 @@ Additional public test servers are listed on the HL7 Confluence [Public Test Ser
 
 ## Environment setup ##
 
-To develop tests for Inferno, you need to have a working copy of Docker Desktop running, and `git` to clone this repository.
+To develop tests for Inferno, you need to have a working copy of [Docker Desktop](https://www.docker.com/products/docker-desktop/) running, and `git` to clone this repository.
 If you are attending the Let's Build session at FHIR DevDays, you may request temporary access to GitHub Codespaces, which
 is an easy way to provision a cloud VM configured to run Inferno and support test development.
 
