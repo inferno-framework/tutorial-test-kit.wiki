@@ -15,6 +15,12 @@ For general documentation about using Inferno Framework to create your own tests
 
 If you are attending the in-person Let's Build session at FHIR DevDays, you can receive temporary access to [GitHub Codespaces](https://github.com/features/codespaces) for the [inferno-tutorial](https://github.com/inferno-training/inferno-tutorial/) GitHub repository, which serves as an easy way to provision a cloud VM configured to run Inferno and support test development.
 
+[Instructions to set up GitHub CodeSpaces](https://docs.google.com/document/d/1nhD782YsZtJpOmsNUJ5OQv6j9TZBeS7DyOdDSZJJIDw/edit?usp=sharing).
+
+1. Run `./setup.sh` in the template repository to retrieve the necessary docker images and create a database.
+2. Build your tests in the `lib` folder.
+3. Run `run.sh` to compile your tests and run Inferno.
+
 ### Local installation
 
 To develop tests for Inferno locally on your machine, perform the following steps to setup Inferno locally:
