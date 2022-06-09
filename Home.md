@@ -1,5 +1,5 @@
 Welcome to the Inferno Test Kit tutorial.  This is a walk-through of useful functionality provided by the Inferno
-Framework to help users develop and package Inferno Test Suites, which can be used to evaluate conformance of
+Framework to help test writers develop and package Inferno Test Suites, which can be used to evaluate conformance of
 FHIR systems to applicable FHIR Implementation Guides or other criteria.
 
 This tutorial is designed to demonstrate commonly used capabilities by the Inferno Framework step-by-step, with
