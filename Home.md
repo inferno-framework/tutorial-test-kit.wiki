@@ -1,32 +1,31 @@
-Welcome to the Inferno Test Kit tutorial.  This is a walk-through of useful functionality provided by the Inferno
+## Introduction
+
+Welcome to the Inferno Test Kit tutorial!  This is a walk-through of useful functionality provided by the Inferno
 Framework to help test writers develop and package Inferno Test Suites, which can be used to evaluate conformance of
 FHIR systems to applicable FHIR Implementation Guides or other criteria.
 
 This tutorial is designed to demonstrate commonly used capabilities by the Inferno Framework step-by-step, with
-the goal of providing a writing a basic set of tests for servers of the [US Core Implementation Guide v3.1.1](http://hl7.org/fhir/us/core/STU3.1.1/).  You can either
-start at the beginning, and work through each step, or skip to steps you are interested in.  Each step
-provides a branch to provide an easy starting point.
+the goal of providing a writing a basic set of tests for servers of the [US Core Implementation Guide v3.1.1](http://hl7.org/fhir/us/core/STU3.1.1/). You can either start at the beginning and work through each step, or skip to the steps you are interested in. Each step includes an independent `branch` in the [inferno-tutorial GitHub repository](https://github.com/inferno-training/inferno-tutorial) for easy navigation.
 
-For general documentation about about using Inferno Framework to create your own tests, visit the [Inferno Framework documentation](https://inferno-framework.github.io/inferno-core/).
+For general documentation about using Inferno Framework to create your own tests, visit the [Inferno Framework documentation](https://inferno-framework.github.io/inferno-core/).
 
-## Servers to test against
-Since we are writing tests for servers, it is helpful to have reference servers to develop tests against.  Some
-commonly used reference servers, loaded with data, includes:
+## Environment setup
 
-* **Inferno Standardized API Demonstration Server**: https://inferno.healthit.gov/reference-server/r4.  This server is protected by a simple mock OAuth2.0 implementation, which can be bypassed by using `SAMPLE_TOKEN` bearer token.  Use patient `85` or `355`.
-* **HAPI Public Server**: https://hapi.fhir.org/r4
+### GitHub Codespaces for HL7 DevDays "Let's Build" session
 
-Additional public test servers are listed on the HL7 Confluence [Public Test Servers](https://confluence.hl7.org/display/FHIR/Public+Test+Servers) Page
+If you are attending the in-person Let's Build session at FHIR DevDays, you can receive temporary access to [GitHub Codespaces](https://github.com/features/codespaces) for the [inferno-tutorial](https://github.com/inferno-training/inferno-tutorial/) GitHub repository, which serves as an easy way to provision a cloud VM configured to run Inferno and support test development.
 
-## Environment setup ##
+### Local installation
 
-To develop tests for Inferno locally, you need to have a working copy of [Docker Desktop](https://www.docker.com/products/docker-desktop/) running, and `git` to clone this repository.
-If you are attending the Let's Build session at FHIR DevDays, you may request temporary access to GitHub Codespaces, which
-is an easy way to provision a cloud VM configured to run Inferno and support test development.
+To develop tests for Inferno locally on your machine, perform the following steps to setup Inferno locally:
+
+1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+2. Clone the [inferno-template](https://github.com/inferno-framework/inferno-template) repository. You can either clone this repository directly or click the green “Use this template” button to create your own repository based on this one.
+3. Run `./setup.sh` in the template repository to retrieve the necessary docker images and create a database, and follow any additional steps described in the [inferno-template README.md file](https://github.com/inferno-framework/inferno-template#readme).
 
 ## Tutorial Steps
 
-The tutorial is broken into the following steps, each building on one-another.  Each step has an associated branch in this repository, for example `step-2` and `step-2-solution`.
+The tutorial is broken into the following steps, which build on one-another. Each step has an associated `branch` in this repository; for example `step-2` and `step-2-solution`.
 
 1. [Add `bearer_token` user input](https://github.com/inferno-training/inferno-tutorial/wiki/1.-Accepting-User-Bearer-Token-Input)
 1. [Create a new search test](https://github.com/inferno-training/inferno-tutorial/wiki/2.-Create-a-new-search-test)
@@ -38,3 +37,14 @@ The tutorial is broken into the following steps, each building on one-another.  
 By the end of the tutorial, you will have a working set of `patient` search tests for all relevant US Core resources, integrated with optional SMART App Launch tests imported from another test kit:
 
 <img width="1338" alt="Screen Shot 2022-06-09 at 1 41 43 AM" src="https://user-images.githubusercontent.com/412901/172773738-e9a30a2a-2a40-4af6-8d47-f2acd1f28bfd.png">
+
+## Resources
+
+### Reference servers to test against
+Since we are writing tests for servers, it is helpful to have reference servers to develop tests against.  Some
+commonly used reference servers, loaded with data, include:
+
+* **Inferno Standardized API Demonstration Server**: https://inferno.healthit.gov/reference-server/r4.  This server is protected by a simple mock OAuth2.0 implementation, which can be bypassed by using `SAMPLE_TOKEN` bearer token.  Use patient `85` or `355`.
+* **HAPI Public Server**: https://hapi.fhir.org/r4
+
+Additional public test servers are listed on the HL7 Confluence [Public Test Servers](https://confluence.hl7.org/display/FHIR/Public+Test+Servers) Page
