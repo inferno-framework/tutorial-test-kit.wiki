@@ -29,3 +29,10 @@ The tutorial is broken into the following steps, each building on one-another.  
 1. [Add `bearer_token` user input](https://github.com/inferno-training/inferno-tutorial/wiki/1.-Accepting-User-Bearer-Token-Input)
 1. [Create a new search test](https://github.com/inferno-training/inferno-tutorial/wiki/2.-Create-a-new-search-test)
 1. [Add implementation guide package](https://github.com/inferno-training/inferno-tutorial/wiki/3.-Add-Implementation-Guide-Package)
+1. [Using Ruby to automate repetitive tests](/inferno-training/inferno-tutorial/wiki/4.-Using-Ruby-to-automate-repetitive-tests)
+1. [Messages and Result Status](/inferno-training/inferno-tutorial/wiki/5.-Messages-and-Result-Status)
+1. [Importing tests](/inferno-training/inferno-tutorial/wiki/6.-Importing-Tests)
+
+By the end of the tutorial, you will have a working set of `patient` search tests for all relevant US Core resources, integrated with optional SMART App Launch tests imported from another test kit:
+
+<img width="1338" alt="Screen Shot 2022-06-09 at 1 41 43 AM" src="https://user-images.githubusercontent.com/412901/172773738-e9a30a2a-2a40-4af6-8d47-f2acd1f28bfd.png">
