@@ -21,7 +21,10 @@ To develop tests for Inferno locally on your machine, perform the following step
 
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/).
 2. Clone the [inferno-template](https://github.com/inferno-framework/inferno-template) repository. You can either clone this repository directly or click the green “Use this template” button to create your own repository based on this one.
-3. Run `./setup.sh` in the template repository to retrieve the necessary docker images and create a database, and follow any additional steps described in the [inferno-template README.md file](https://github.com/inferno-framework/inferno-template#readme).
+3. Run `./setup.sh` in the template repository to retrieve the necessary docker images and create a database.
+4. Build your tests in the `lib` folder.
+5. Run `run.sh` to build your tests and run inferno.
+6. Additional information can be found in the "Instructions" section of the [inferno-template README.md file](https://github.com/inferno-framework/inferno-template#readme).
 
 ## Tutorial Steps
 
