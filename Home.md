@@ -7,6 +7,8 @@ the goal of providing a writing a basic set of tests for servers of the [US Core
 start at the beginning, and work through each step, or skip to steps you are interested in.  Each step
 provides a branch to provide an easy starting point.
 
+For general documentation about about using Inferno Framework to create your own tests, visit the [Inferno Framework documentation](https://inferno-framework.github.io/inferno-core/).
+
 ## Servers to test against
 Since we are writing tests for servers, it is helpful to have reference servers to develop tests against.  Some
 commonly used reference servers, loaded with data, includes:
