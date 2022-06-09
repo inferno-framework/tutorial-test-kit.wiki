@@ -18,7 +18,7 @@ If you are attending the in-person Let's Build session at FHIR DevDays, you can 
 [Instructions to set up GitHub CodeSpaces](https://docs.google.com/document/d/1nhD782YsZtJpOmsNUJ5OQv6j9TZBeS7DyOdDSZJJIDw/edit?usp=sharing).
 
 1. Run `./setup.sh` in the template repository to retrieve the necessary docker images and create a database.
-2. Build your tests in the `lib` folder.
+2. Build your tests in the `lib` folder (see **Tutorial Steps** section below).
 3. Run `run.sh` to compile your tests and run Inferno.
 
 ### Local installation
@@ -37,11 +37,11 @@ To develop tests for Inferno locally on your machine, perform the following step
 The tutorial is broken into the following steps, which build on one-another. Each step has an associated `branch` in this repository; for example `step-2` and `step-2-solution`.
 
 1. [Add `bearer_token` user input](https://github.com/inferno-training/inferno-tutorial/wiki/1.-Accepting-User-Bearer-Token-Input)
-1. [Create a new search test](https://github.com/inferno-training/inferno-tutorial/wiki/2.-Create-a-new-search-test)
-1. [Add implementation guide package](https://github.com/inferno-training/inferno-tutorial/wiki/3.-Add-Implementation-Guide-Package)
-1. [Using Ruby to automate repetitive tests](/inferno-training/inferno-tutorial/wiki/4.-Using-Ruby-to-automate-repetitive-tests)
-1. [Messages and Result Status](/inferno-training/inferno-tutorial/wiki/5.-Messages-and-Result-Status)
-1. [Importing tests](/inferno-training/inferno-tutorial/wiki/6.-Importing-Tests)
+2. [Create a new search test](https://github.com/inferno-training/inferno-tutorial/wiki/2.-Create-a-new-search-test)
+3. [Add implementation guide package](https://github.com/inferno-training/inferno-tutorial/wiki/3.-Add-Implementation-Guide-Package)
+4. [Using Ruby to automate repetitive tests](/inferno-training/inferno-tutorial/wiki/4.-Using-Ruby-to-automate-repetitive-tests)
+5. [Messages and Result Status](/inferno-training/inferno-tutorial/wiki/5.-Messages-and-Result-Status)
+6. [Importing tests](/inferno-training/inferno-tutorial/wiki/6.-Importing-Tests)
 
 By the end of the tutorial, you will have a working set of `patient` search tests for all relevant US Core resources, integrated with optional SMART App Launch tests imported from another test kit:
 
