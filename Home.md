@@ -18,9 +18,14 @@ Additional public test servers are listed on the HL7 Confluence [Public Test Ser
 
 ## Environment setup ##
 
-..installation instructions (probably should be links, if they are long)
+To develop tests for Inferno, you need to have a working copy of Docker Desktop running, and `git` to clone this repository.
+If you are attending the Let's Build session at FHIR DevDays, you may request temporary access to GitHub Codespaces, which
+is an easy way to provision a cloud VM configured to run Inferno and support test development.
 
 ## Tutorial Steps
+
+The tutorial is broken into the following steps, each building on one-another.  Each step has an associated branch in this repository, for example `step-2` and `step-2-solution`.
+
 1. [Add `bearer_token` user input](https://github.com/inferno-training/inferno-tutorial/wiki/1.-Accepting-User-Bearer-Token-Input)
 1. [Create a new search test](https://github.com/inferno-training/inferno-tutorial/wiki/2.-Create-a-new-search-test)
 1. [Add implementation guide package](https://github.com/inferno-training/inferno-tutorial/wiki/3.-Add-Implementation-Guide-Package)
