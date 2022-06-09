@@ -3,7 +3,7 @@ Framework to help users develop and package Inferno Test Suites, which can be us
 FHIR systems to applicable FHIR Implementation Guides or other criteria.
 
 This tutorial is designed to demonstrate commonly used capabilities by the Inferno Framework step-by-step, with
-the goal of providing a simple set of tests for servers of the US Core Implementation Guide.  You can either
+the goal of providing a simple set of tests for servers of the [US Core Implementation Guide v3.1.1](http://hl7.org/fhir/us/core/STU3.1.1/).  You can either
 start at the beginning, and work through each step, or skip to steps you are interested in.  Each step
 provides a branch to provide an easy starting point.
 
